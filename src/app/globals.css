@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cozy-50: #fdfbf7;
+  --color-cozy-100: #f8f3e8;
+  --color-cozy-200: #eddcb9;
+  --color-cozy-900: #2c1d11;
+}
+
+body {
+  background-color: #1e1b18; /* Cozy Dark Background */
+  color: #f5efe6;            /* Soft Cream Text */
+}

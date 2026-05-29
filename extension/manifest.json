@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "CraftyPost Grabber",
+  "version": "1.0",
+  "description": "One-click product scrapers for Shopee & Lazada saving directly into your CraftyPost Hub.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.shopee.co.th/*",
+    "https://*.lazada.co.th/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
